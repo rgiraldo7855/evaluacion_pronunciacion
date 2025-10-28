@@ -1,0 +1,17 @@
+# --- Carpetas internas protegidas ---
+.internal_data/
+models/
+__pycache__/
+
+# --- Archivos temporales ---
+*.tmp
+*.log
+*.wav
+*.mp3
+*.m4a
+*.txt~
+*.bak
+
+# --- Archivos del sistema ---
+.DS_Store
+Thumbs.db
